@@ -5,9 +5,9 @@
 
 **常用工具精选 · 平台一眼看懂 · 官方入口直达**
 
-Windows / macOS / Linux / Android / iOS / OpenWrt
+Windows / macOS / Linux / Android / Android TV / iOS / OpenWrt
 
-[快速选型](#quick-start) · [平台对照](#platforms) · [客户端下载](#clients) · [订阅工具](#subscriptions) · [常见问题](#faq)
+[快速选型](#quick-start) · [平台对照](#platforms) · [客户端下载](#clients) · [订阅工具](#subscriptions) · [管理面板](#dashboards) · [常见问题](#faq)
 
 </div>
 
@@ -33,12 +33,14 @@ Windows / macOS / Linux / Android / iOS / OpenWrt
 | :--- | :--- | :--- |
 | Windows / macOS / Linux，使用 Clash 配置 | **Clash Verge Rev、Clash Party** | 集中管理订阅、策略组和分流规则 |
 | 电脑与 Android，希望使用同一套界面 | **FlClash** | 覆盖桌面与 Android，基于 Mihomo |
+| Android TV，想用遥控器选节点 | **Bettbox** | 扫码导入配置，在电视上用遥控器切换节点 |
 | 电脑、Android、iPhone 都要用 | **Hiddify、Karing、Clash Mi** | 提供多个平台的客户端，按配置生态选择 |
 | 桌面端管理 VLESS / VMess 等节点 | **v2rayN** | 多内核节点管理，支持三大桌面系统 |
 | Android，偏好节点列表式管理 | **v2rayNG、NekoBox for Android** | 可按节点与订阅组织配置 |
 | iPhone / iPad，日常订阅与分流 | **Shadowrocket、Stash** | 苹果端常见选择；注意付费与配置格式 |
 | 苹果设备，需要重写、脚本或网络调试 | **Surge、Quantumult X、Loon** | 按各自规则与脚本生态选择 |
 | 合并、筛选、重命名多个订阅 | **Sub-Store** | 集中处理订阅后再分发给客户端 |
+| 已有 Mihomo，想用浏览器管理 | **MetaCubeXD、Zashboard** | 查看连接、切换策略组，支持自行部署面板 |
 | OpenWrt，希望统一管理家庭网络 | **OpenClash、Nikki、PassWall** | 路由器端配置与透明代理管理 |
 
 以上按使用场景整理，不是速度排名。连接表现取决于节点、网络、配置和客户端版本。
@@ -53,6 +55,8 @@ Windows / macOS / Linux / Android / iOS / OpenWrt
 | Clash Verge Rev | ✅ | ✅ | ✅ | — | — |
 | Clash Party | ✅ | ✅ | ✅ | — | — |
 | FlClash | ✅ | ✅ | ✅ | ✅ | — |
+| Bettbox | ✅ | ✅ | ✅ | ✅（含 Android TV） | — |
+| Husi（虎兕） | ✅ | ✅ | ✅ | ✅ | — |
 | Hiddify | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Karing | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Clash Mi | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -81,6 +85,8 @@ Windows / macOS / Linux / Android / iOS / OpenWrt
 | **Clash Verge Rev** | Mihomo | 桌面订阅管理、规则分流、策略组切换 | [Releases](https://github.com/clash-verge-rev/clash-verge-rev/releases) |
 | **Clash Party** | Mihomo | 使用 Clash 配置的桌面用户；原名 Mihomo Party | [Releases](https://github.com/mihomo-party-org/clash-party/releases) |
 | **FlClash** | Mihomo | 桌面与 Android 使用相近的操作方式 | [Releases](https://github.com/chen08209/FlClash/releases) |
+| **Bettbox** | Mihomo | 导入 Clash / Mihomo 订阅，支持 DNS 调试。Android TV 版适配遥控器，支持扫码导入配置 | [按平台下载](https://bettbox.dev/download/) · [Releases](https://github.com/appshubcc/Bettbox/releases) |
+| **Husi（虎兕）** | 代理集管理 | 在桌面和 Android 上按组管理节点。Windows 可选自带 Java 运行环境的 `-jbr` 安装包 | [Releases](https://github.com/xchacha20-poly1305/husi/releases) |
 | **Hiddify** | sing-box 生态 | 多平台导入订阅、自动选择节点；原 Hiddify Next | [Releases](https://github.com/hiddify/hiddify-app/releases) · [官网](https://hiddify.com/) |
 | **Karing** | 修改版 sing-box | 多平台订阅管理与分流规则配置 | [Releases](https://github.com/KaringX/karing/releases) · [官网](https://karing.app/) |
 | **Clash Mi** | Mihomo | 希望在苹果、Android 和桌面使用 Mihomo 配置 | [Releases](https://github.com/KaringX/clashmi/releases) · [官网](https://clashmi.app/) |
@@ -141,6 +147,16 @@ Surfboard 并不具备 Surge 的全部功能，重写、脚本和协议支持应
 | **PassWall** | 多组件代理体系 | 在 OpenWrt 管理节点、分流与相关依赖 | [Releases](https://github.com/Openwrt-Passwall/openwrt-passwall/releases) |
 
 路由器插件需要匹配 OpenWrt 版本、CPU 架构、包管理器和防火墙环境。先查看项目安装说明，再选择对应软件包；这些插件不是手机或电脑安装包。
+
+<a id="dashboards"></a>
+## 🎛️ Mihomo 管理面板
+
+如果路由器或电脑已经运行 Mihomo，可以用下面的面板查看连接、切换节点和管理策略组。首次连接需要填写 Mihomo 的控制接口地址和密钥。
+
+| 面板 | 适合什么需求 | 官方入口 |
+| :--- | :--- | :--- |
+| **MetaCubeXD** | Mihomo 官方面板，可用浏览器访问，也提供桌面应用 | [在线面板](https://d.metacubex.one/) · [Releases](https://github.com/MetaCubeX/metacubexd/releases) |
+| **Zashboard** | 常用手机管理 Mihomo，可把网页添加到主屏幕，像应用一样打开 | [部署说明](https://github.com/Zephyruso/zashboard) · [Releases](https://github.com/Zephyruso/zashboard/releases) |
 
 ## ⚙️ 内核与开发工具
 
@@ -213,7 +229,7 @@ Surfboard 并不具备 Surge 的全部功能，重写、脚本和协议支持应
 
 <div align="center">
 
-**整理日期：2026-09-09** · 版本、价格与分发状态以官方页面为准
+**整理日期：2026-12-15** · 版本、价格与分发状态以官方页面为准
 
 [返回顶部](#top)
 
