@@ -95,6 +95,7 @@ Windows / macOS / Linux / Android / Android TV / iOS / OpenWrt
 | **Clash Nyanpasu** | Clash 生态 | 希望尝试另一种桌面界面与配置管理方式 | [Releases](https://github.com/libnyanpasu/clash-nyanpasu/releases) |
 | **GUI.for.Clash** | Mihomo | 需要桌面 GUI 管理 Mihomo 配置 | [Releases](https://github.com/GUI-for-Cores/GUI.for.Clash/releases) |
 | **GUI.for.SingBox** | sing-box | 需要桌面 GUI 管理 sing-box 配置 | [Releases](https://github.com/GUI-for-Cores/GUI.for.SingBox/releases) |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | - | - |
 
 **格式提醒：** 支持导入某种订阅，不等于完整支持该格式中的所有 DNS、脚本、覆写和规则字段。跨内核迁移前先检查配置兼容性。
 
